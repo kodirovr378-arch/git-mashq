@@ -1,3 +1,5 @@
+print("Salom! Do‘konimizga xush kelibsiz!")
+
 mahsulot = "Kitob"
 narx = 45_000
 soni = 3
